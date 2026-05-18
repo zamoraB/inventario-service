@@ -1,0 +1,19 @@
+## Nombre del sitio — se reemplaza con el nombre del servicio al ejecutar el template
+site_name: inventario-service
+
+## Descripción del sitio — se reemplaza con la descripción del servicio
+site_description: Servicio de gestion de inventario Lyncorp
+
+##Le dice a MkDocs dónde están los archivos Markdown.
+## Siempre apunta a la carpeta docs
+docs_dir: docs
+
+# Define qué páginas aparecen en el menú lateral izquierdo de TechDocs.
+# Ahora solo tiene una página (index.md)
+nav:
+  - Inicio: index.md
+
+# Le dice a MkDocs que use el plugin de TechDocs.
+# Esta línea es obligatoria — sin ella Backstage no puede renderizar la documentación.  
+plugins:
+  - techdocs-core

@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: inventario-service
+  title: inventario-service
+  description: Servicio de gestion de inventario Lyncorp
+  annotations:
+    github.com/project-slug: zamoraB/inventario-service
+    # Esto le dice a Backstage que los archivos de TechDocs están en la raíz del repositorio
+    backstage.io/techdocs-ref: dir:. 
+  tags:
+    - csharp
+    
+    - dotnet
+    
+    - rest-api
+spec:
+  type: service
+  lifecycle: development
+  owner: group:default/lyncorp-backend-team
+  system: lyncorp-platform
